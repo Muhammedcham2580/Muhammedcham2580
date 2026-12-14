@@ -91,7 +91,13 @@ export default function EnrollForm() {
         Send via WhatsApp
       </button>
       <p className="form-note">
-        Prefer to call? <a href={`tel:${SITE.phoneDial}`}>{SITE.phoneDisplay}</a>
+        Prefer to call?{" "}
+        {SITE.phones.map((p, i) => (
+          <span key={p.dial}>
+            {i > 0 && " or "}
+            <a href={`tel:${p.dial}`}>{p.display}</a>
+          </span>
+        ))}
       </p>
     </form>
   );

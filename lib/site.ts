@@ -9,12 +9,15 @@ export const SITE = {
   location: "Bakoteh",
   address: ["FABU Memorial Daycare", "Bakoteh, Kanifing Municipality", "The Gambia"],
 
-  // Phone number as people should read it
-  phoneDisplay: "+220 000 0000",
-  // Same number for calling: country code + digits, no spaces
-  phoneDial: "+2200000000",
-  // WhatsApp: digits only, country code first, NO "+" or spaces (e.g. "2207123456")
-  whatsapp: "2200000000",
+  founder: "Mrs. Sanneh",
+
+  // Phone numbers: `display` is how people read it, `dial` is for tapping to call (no spaces)
+  phones: [
+    { display: "+220 833 997 212", dial: "+220833997212" },
+    { display: "+220 877 997 212", dial: "+220877997212" },
+  ],
+  // WhatsApp: digits only, country code first, NO "+" or spaces
+  whatsapp: "220833997212",
   email: "info@fabudaycare.com",
 
   hoursShort: "Mon – Fri: 7:30 AM – 6:00 PM",

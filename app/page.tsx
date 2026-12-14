@@ -20,7 +20,7 @@ import {
 } from "@/lib/site";
 
 export default function Home() {
-  const tel = `tel:${SITE.phoneDial}`;
+  const [mainPhone] = SITE.phones;
 
   return (
     <>
@@ -30,7 +30,7 @@ export default function Home() {
           <span>📍 Bakoteh, Kanifing Municipality, The Gambia</span>
           <span className="topbar-right">
             <span>🕗 {SITE.hoursShort}</span>
-            <a href={tel}>📞 {SITE.phoneDisplay}</a>
+            <a href={`tel:${mainPhone.dial}`}>📞 {mainPhone.display}</a>
           </span>
         </div>
       </div>
@@ -78,10 +78,10 @@ export default function Home() {
               {/* Replace with a real photo: <img src="/images/about.jpg" alt="..." className="about-img" /> */}
               <div className="photo-placeholder tall">
                 <span>📷</span>
-                <p>Add a photo of the daycare or the founder here</p>
+                <p>Add a photo of {SITE.founder}, our founder, here</p>
               </div>
               <div className="about-card">
-                <strong>Our Promise</strong>
+                <strong>Founded by {SITE.founder}</strong>
                 <p>Every child is safe, seen and loved.</p>
               </div>
             </div>
@@ -89,7 +89,7 @@ export default function Home() {
               <span className="eyebrow">About Us</span>
               <h2>More than a daycare — a second home</h2>
               <p>
-                {SITE.name} was founded with one simple belief: every child deserves a happy, safe and loving start in
+                {SITE.name} was founded by <strong>{SITE.founder}</strong> with one simple belief: every child deserves a happy, safe and loving start in
                 life. Located in the heart of {SITE.location}, we provide quality early childhood care for working
                 families in our community.
               </p>
@@ -324,7 +324,14 @@ export default function Home() {
                 </li>
                 <li>
                   <span className="c-icon">📞</span>
-                  <div><strong>Phone</strong><p><a href={tel}>{SITE.phoneDisplay}</a></p></div>
+                  <div>
+                    <strong>Phone</strong>
+                    <p>
+                      {SITE.phones.map((p) => (
+                        <a key={p.dial} href={`tel:${p.dial}`} className="line">{p.display}</a>
+                      ))}
+                    </p>
+                  </div>
                 </li>
                 <li>
                   <span className="c-icon">💬</span>
@@ -379,7 +386,9 @@ export default function Home() {
             <h4>Contact</h4>
             <ul>
               <li>Bakoteh, The Gambia</li>
-              <li><a href={tel}>{SITE.phoneDisplay}</a></li>
+              {SITE.phones.map((p) => (
+                <li key={p.dial}><a href={`tel:${p.dial}`}>{p.display}</a></li>
+              ))}
               <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
             </ul>
           </div>

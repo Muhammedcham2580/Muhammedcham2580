@@ -27,7 +27,7 @@ Almost everything is in **`lib/site.ts`**:
 Page layout lives in `app/page.tsx`, colours and styling in `app/globals.css` (top of the file).
 
 ### Before going live
-1. Put the **real phone and WhatsApp numbers** in `SITE` (WhatsApp = digits only, e.g. `2207123456`).
+1. Phone numbers live in `SITE.phones`; WhatsApp (digits only) in `SITE.whatsapp`.
 2. Replace the **placeholder testimonials** with real quotes from parents (with permission).
 3. Add **photos**: put them in `public/images/` and set `src: "/images/your-photo.jpg"` in `GALLERY`.
 4. Check the opening hours, ages and fees text match how the daycare actually runs.
