@@ -1,5 +1,5 @@
 /* =========================================================
-   FABU Memorial Daycare — Styles
+   FaBu Memorial Daycare & ELC — Styles
    Change the colours below to restyle the whole site.
    ========================================================= */
 :root {
@@ -93,7 +93,7 @@ p { margin: 0 0 1em; }
   transition: box-shadow .3s;
 }
 .header.scrolled { box-shadow: 0 4px 20px rgba(31,58,95,.10); }
-.nav { display: flex; align-items: center; justify-content: space-between; padding: .8rem 0; }
+.nav { display: flex; align-items: center; justify-content: space-between; padding: .5rem 0; }
 .logo { display: flex; align-items: center; gap: .6rem; color: var(--navy); }
 .logo:hover { text-decoration: none; }
 .logo-mark { width: 48px; height: 48px; flex-shrink: 0; }
@@ -384,3 +384,9 @@ p { margin: 0 0 1em; }
 .line { display: block; }
 .about-img { width: 100%; min-height: 420px; object-fit: cover; border-radius: var(--radius); }
 .form .form-error { margin: 0; }
+
+/* ---------- Real logo image ---------- */
+.logo-img { height: 80px; width: auto; display: block; }
+.logo-light { background: #fff; padding: 8px 12px; border-radius: 14px; display: inline-flex; }
+.logo-light .logo-img { height: 84px; }
+@media (max-width: 600px) { .logo-img { height: 62px; } }

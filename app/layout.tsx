@@ -6,11 +6,11 @@ const fredoka = Fredoka({ subsets: ["latin"], weight: ["500", "600", "700"], var
 const nunito = Nunito({ subsets: ["latin"], weight: ["400", "600", "700", "800"], variable: "--font-nunito" });
 
 export const metadata: Metadata = {
-  title: "FABU Memorial Daycare | Loving Childcare in Bakoteh, The Gambia",
+  title: "FaBu Memorial Daycare & ELC | Daycare & Early Learning Centre in Bakoteh, The Gambia",
   description:
-    "FABU Memorial Daycare in Bakoteh, The Gambia — a safe, caring and fun place for babies, toddlers and preschoolers to learn and grow.",
+    "FaBu Memorial Daycare & Early Learning Centre (ELC) in Bakoteh, The Gambia — a safe, caring and fun place for babies, toddlers and preschoolers to learn and grow.",
   openGraph: {
-    title: "FABU Memorial Daycare — Bakoteh",
+    title: "FaBu Memorial Daycare & ELC — Bakoteh",
     description: "A safe, loving place for your little ones to learn, play and grow.",
     type: "website",
   },

@@ -171,7 +171,7 @@ export default function Home() {
         <section className="section alt" id="routine">
           <div className="container routine-grid">
             <div className="reveal">
-              <span className="eyebrow">A Day at FABU</span>
+              <span className="eyebrow">A Day at FaBu</span>
               <h2>Our daily routine</h2>
               <p>Children feel secure when they know what comes next. Our gentle routine balances learning, play, meals and rest.</p>
               <a href="#enroll" className="btn btn-primary">Reserve a Spot</a>
@@ -195,7 +195,7 @@ export default function Home() {
           <div className="container">
             <div className="section-head reveal">
               <span className="eyebrow">Gallery</span>
-              <h2>Happy moments at FABU</h2>
+              <h2>Happy moments at FaBu</h2>
               <p>A peek into our classrooms, play areas and fun activities.</p>
             </div>
             <div className="gallery">
@@ -243,7 +243,7 @@ export default function Home() {
           <div className="container">
             <div className="section-head reveal">
               <span className="eyebrow">Admissions</span>
-              <h2>Joining FABU is easy</h2>
+              <h2>Joining FaBu is easy</h2>
               <p>Three simple steps to get your child started.</p>
             </div>
             <div className="steps">

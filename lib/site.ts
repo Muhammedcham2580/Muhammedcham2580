@@ -1,13 +1,13 @@
 /* =========================================================
-   FABU Memorial Daycare — SITE SETTINGS & CONTENT
+   FaBu Memorial Daycare & ELC — SITE SETTINGS & CONTENT
    ✏️  Edit this file to update the details shown across the site.
    ========================================================= */
 
 export const SITE = {
-  name: "FABU Memorial Daycare",
-  shortName: "FABU",
+  name: "FaBu Memorial Daycare & ELC",
+  shortName: "FaBu",
   location: "Bakoteh",
-  address: ["FABU Memorial Daycare", "Bakoteh, Kanifing Municipality", "The Gambia"],
+  address: ["FaBu Memorial Daycare & ELC", "Bakoteh, Kanifing Municipality", "The Gambia"],
 
   founder: "Mrs. Sanneh",
 
@@ -33,7 +33,7 @@ export const whatsappLink = (message?: string) =>
   `https://wa.me/${SITE.whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ""}`;
 
 export const DEFAULT_WA_MESSAGE =
-  "Hello FABU Memorial Daycare! I would like to know more about enrolling my child.";
+  "Hello FaBu Memorial Daycare & ELC! I would like to know more about enrolling my child.";
 
 export const NAV_LINKS = [
   { href: "#about", label: "About" },
@@ -105,7 +105,7 @@ export const GALLERY: { label: string; icon: string; src?: string }[] = [
 
 /* TESTIMONIALS: ⚠️ replace with REAL quotes from parents (with their permission) before going live. */
 export const TESTIMONIALS = [
-  { quote: "Add a short quote from a happy parent here — what they love most about FABU.", name: "Parent Name", role: "Parent of a toddler", color: "#ff6b5b" },
+  { quote: "Add a short quote from a happy parent here — what they love most about FaBu.", name: "Parent Name", role: "Parent of a toddler", color: "#ff6b5b" },
   { quote: "Add a second parent quote here — for example about the staff, meals or safety.", name: "Parent Name", role: "Parent of a preschooler", color: "#5b8def" },
   { quote: "Add a third parent quote here — for example how their child has grown since joining.", name: "Parent Name", role: "Parent of an infant", color: "#3fb68b" },
 ];
