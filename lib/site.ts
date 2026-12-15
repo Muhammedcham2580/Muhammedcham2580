@@ -92,15 +92,21 @@ export const ROUTINE = [
   { time: "4:00 – 6:00 PM", title: "Snack & Pick-up", text: "Free play until parents arrive." },
 ];
 
-/* GALLERY: put photos in /public/images and set `src`, e.g. src: "/images/art.jpg".
-   Items without `src` show a coloured placeholder. */
-export const GALLERY: { label: string; icon: string; src?: string }[] = [
-  { label: "Arts & Crafts", icon: "🎨" },
-  { label: "Story Time", icon: "📚" },
-  { label: "Outdoor Play", icon: "⚽" },
-  { label: "Meal Time", icon: "🍽️" },
-  { label: "Music & Dance", icon: "🎵" },
-  { label: "Our Classroom", icon: "🏫" },
+/* PHOTOS used in the welcome and about sections */
+export const HERO_PHOTO = { src: "/images/photo-02.jpg", alt: "Children writing at their tables in a FaBu classroom" };
+export const ABOUT_PHOTO = { src: "/images/photo-07.jpg", alt: "A FaBu teacher working with a group of children" };
+
+/* GALLERY: photos live in /public/images.
+   size: "big" = 2×2 tile, "tall" = 1×2 tile, "wide" = 2×1 tile, leave out for a normal tile. */
+export const GALLERY: { src: string; label: string; size?: "big" | "tall" | "wide" }[] = [
+  { src: "/images/photo-03.jpg", label: "Writing practice in class", size: "big" },
+  { src: "/images/photo-05.jpg", label: "Small-group reading with our teacher", size: "tall" },
+  { src: "/images/photo-04.jpg", label: "Our youngest learners", size: "tall" },
+  { src: "/images/photo-08.jpg", label: "Our colourful classroom", size: "tall" },
+  { src: "/images/photo-09.jpg", label: "One-on-one support", size: "tall" },
+  { src: "/images/photo-10.jpg", label: "Learning letters and numbers" },
+  { src: "/images/photo-11.jpg", label: "Lesson time" },
+  { src: "/images/photo-01.jpg", label: "Concentrating hard", size: "wide" },
 ];
 
 /* TESTIMONIALS: ⚠️ replace with REAL quotes from parents (with their permission) before going live. */

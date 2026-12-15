@@ -1,7 +1,8 @@
 import Header from "@/components/Header";
 import Logo from "@/components/Logo";
-import HeroArt from "@/components/HeroArt";
+import Image from "next/image";
 import EnrollForm from "@/components/EnrollForm";
+import Gallery from "@/components/Gallery";
 import RevealOnScroll from "@/components/Reveal";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import {
@@ -9,7 +10,8 @@ import {
   PROGRAMS,
   FEATURES,
   ROUTINE,
-  GALLERY,
+  HERO_PHOTO,
+  ABOUT_PHOTO,
   TESTIMONIALS,
   STEPS,
   DOCUMENTS,
@@ -60,8 +62,15 @@ export default function Home() {
                 <li><span>🛡️</span> Safe &amp; secure</li>
               </ul>
             </div>
-            <div className="hero-art reveal">
-              <HeroArt />
+            <div className="hero-photo reveal">
+              <span className="hero-blob" aria-hidden="true" />
+              <div className="hero-photo-frame">
+                <Image src={HERO_PHOTO.src} alt={HERO_PHOTO.alt} fill priority sizes="(max-width: 900px) 92vw, 540px" />
+              </div>
+              <div className="hero-photo-tag">
+                <strong>📍 Real classrooms</strong>
+                <span>Right here in {SITE.location}</span>
+              </div>
             </div>
           </div>
           <div className="wave" aria-hidden="true">
@@ -75,10 +84,8 @@ export default function Home() {
         <section className="section" id="about">
           <div className="container about-grid">
             <div className="about-photo reveal">
-              {/* Replace with a real photo: <img src="/images/about.jpg" alt="..." className="about-img" /> */}
-              <div className="photo-placeholder tall">
-                <span>📷</span>
-                <p>Add a photo of {SITE.founder}, our founder, here</p>
+              <div className="about-img">
+                <Image src={ABOUT_PHOTO.src} alt={ABOUT_PHOTO.alt} fill sizes="(max-width: 900px) 92vw, 520px" />
               </div>
               <div className="about-card">
                 <strong>Founded by {SITE.founder}</strong>
@@ -198,19 +205,7 @@ export default function Home() {
               <h2>Happy moments at FaBu</h2>
               <p>A peek into our classrooms, play areas and fun activities.</p>
             </div>
-            <div className="gallery">
-              {GALLERY.map((g, i) =>
-                g.src ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img key={g.label} src={g.src} alt={g.label} className={`g${i + 1} reveal`} />
-                ) : (
-                  <div key={g.label} className={`photo-placeholder g${i + 1} reveal`}>
-                    <span>{g.icon}</span>
-                    <p>{g.label}</p>
-                  </div>
-                )
-              )}
-            </div>
+            <Gallery />
           </div>
         </section>
 
