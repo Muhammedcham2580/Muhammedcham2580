@@ -60,6 +60,7 @@ export default function Home() {
                 <li><span>👶</span> Babies to 5 years</li>
                 <li><span>🍲</span> Healthy meals</li>
                 <li><span>🛡️</span> Safe &amp; secure</li>
+                <li><span>📖</span> English &amp; Arabic</li>
               </ul>
             </div>
             <div className="hero-photo reveal">
