@@ -93,18 +93,18 @@ export const ROUTINE = [
 ];
 
 /* PHOTOS used in the welcome and about sections */
-export const HERO_PHOTO = { src: "/photos/photo-02.jpg", alt: "Children writing at their tables in a FaBu classroom" };
-export const ABOUT_PHOTO = { src: "/photos/photo-07.jpg", alt: "A FaBu teacher working with a group of children" };
+export const HERO_PHOTO = { src: "/classroom/photo-02.jpg", alt: "Children writing at their tables in a FaBu classroom" };
+export const ABOUT_PHOTO = { src: "/classroom/photo-07.jpg", alt: "A FaBu teacher working with a group of children" };
 
-/* GALLERY: photos live in /public/photos.
+/* GALLERY: photos live in /public/classroom.
    size: "big" = 2×2 tile, "tall" = 1×2 tile, "wide" = 2×1 tile, leave out for a normal tile. */
 export const GALLERY: { src: string; label: string; size?: "big" | "tall" | "wide" }[] = [
-  { src: "/photos/photo-03.jpg", label: "Writing practice in class", size: "big" },
-  { src: "/photos/photo-05.jpg", label: "Small-group reading with our teacher", size: "tall" },
-  { src: "/photos/photo-04.jpg", label: "Our youngest learners", size: "tall" },
-  { src: "/photos/photo-08.jpg", label: "Our colourful classroom", size: "tall" },
-  { src: "/photos/photo-01.jpg", label: "Concentrating hard", size: "big" },
-  { src: "/photos/photo-10.jpg", label: "Learning letters and numbers", size: "tall" },
+  { src: "/classroom/photo-03.jpg", label: "Writing practice in class", size: "big" },
+  { src: "/classroom/photo-05.jpg", label: "Small-group reading with our teacher", size: "tall" },
+  { src: "/classroom/photo-04.jpg", label: "Our youngest learners", size: "tall" },
+  { src: "/classroom/photo-08.jpg", label: "Our colourful classroom", size: "tall" },
+  { src: "/classroom/photo-01.jpg", label: "Concentrating hard", size: "big" },
+  { src: "/classroom/photo-10.jpg", label: "Learning letters and numbers", size: "tall" },
 ];
 
 /* TESTIMONIALS: ⚠️ replace with REAL quotes from parents (with their permission) before going live. */
