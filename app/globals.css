@@ -480,8 +480,6 @@ p { margin: 0 0 1em; }
 .btn .ico { margin-right: .35em; }
 
 /* ---------- Our Motto ---------- */
-.motto-photo { position: relative; aspect-ratio: 1700 / 730; margin: 0 0 2rem; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); }
-.motto-photo img { object-fit: cover; }
 .motto-quote { margin: 0; text-align: center; background: var(--alt); border-left: 6px solid var(--sun); border-radius: var(--radius); padding: 2rem 2.2rem; }
 .motto-quote p { font-family: var(--font-head); color: var(--navy); font-size: clamp(1.2rem, 2.4vw, 1.6rem); line-height: 1.45; margin: 0 0 .8rem; }
 .motto-quote footer { color: var(--muted); font-size: .95rem; font-weight: 700; }

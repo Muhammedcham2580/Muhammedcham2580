@@ -311,12 +311,9 @@ export default function Home() {
               <span className="eyebrow">Our Motto</span>
               <h2>What FaBu stands for</h2>
             </div>
-            <figure className="motto-photo reveal">
-              <Image src="/classroom/banner.jpg" alt="The FaBu Memorial Daycare & ELC banner outside the school in Bakoteh" fill sizes="(max-width: 900px) 92vw, 820px" />
-            </figure>
             <blockquote className="motto-quote reveal">
               <p>&ldquo;{SITE.motto}&rdquo;</p>
-              <footer>— Our banner, outside the school in {SITE.location}</footer>
+              <footer>— {SITE.name}</footer>
             </blockquote>
           </div>
         </section>
