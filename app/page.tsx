@@ -20,7 +20,6 @@ import {
   STEPS,
   DOCUMENTS,
   DAILY_ITEMS,
-  FAQS,
   DEFAULT_WA_MESSAGE,
   whatsappLink,
 } from "@/lib/site";
@@ -118,7 +117,7 @@ export default function Home() {
                   <span className="dot coral" />
                   <div>
                     <strong>Our Mission</strong>
-                    <p>{SITE.motto}</p>
+                    <p>To give every child a safe, joyful and enriching environment where they can grow with confidence.</p>
                   </div>
                 </div>
                 <div className="value">
@@ -305,21 +304,20 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ============ FAQ ============ */}
-        <section className="section" id="faq">
+        {/* ============ OUR MOTTO ============ */}
+        <section className="section motto" id="motto">
           <div className="container narrow">
             <div className="section-head reveal">
-              <span className="eyebrow">FAQ</span>
-              <h2>Questions parents often ask</h2>
+              <span className="eyebrow">Our Motto</span>
+              <h2>What FaBu stands for</h2>
             </div>
-            <div className="faq reveal">
-              {FAQS.map((f) => (
-                <details key={f.q}>
-                  <summary>{f.q}</summary>
-                  <p>{f.a}</p>
-                </details>
-              ))}
-            </div>
+            <figure className="motto-photo reveal">
+              <Image src="/classroom/banner.jpg" alt="The FaBu Memorial Daycare & ELC banner outside the school in Bakoteh" fill sizes="(max-width: 900px) 92vw, 820px" />
+            </figure>
+            <blockquote className="motto-quote reveal">
+              <p>&ldquo;{SITE.motto}&rdquo;</p>
+              <footer>— Our banner, outside the school in {SITE.location}</footer>
+            </blockquote>
           </div>
         </section>
 
@@ -433,7 +431,7 @@ export default function Home() {
               <li><a href="#programs">Programs</a></li>
               <li><a href="#admissions">Admissions</a></li>
               <li><a href="#support">Support Us</a></li>
-              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#motto">Our Motto</a></li>
             </ul>
           </div>
           <div>

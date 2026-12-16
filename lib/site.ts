@@ -162,14 +162,3 @@ export const DAILY_ITEMS = [
   "Baby formula / milk if needed",
   "A small blanket for nap time",
 ];
-
-export const FAQS = [
-  { q: "What ages do you accept?", a: "We care for children from about 6 months up to 6 years old, in groups suited to their age." },
-  { q: "What are your opening hours?", a: "We are open Monday to Friday, from 7:30 AM to 6:00 PM. We are closed on weekends and public holidays." },
-  { q: "Which languages do you teach?", a: "English, French and Arabic. Alongside reading and numbers in English, our children learn French and Arabic — words, songs, letters and writing — in a fun, age-appropriate way." },
-  { q: "Do you provide food?", a: "Yes. Children receive healthy meals and snacks during the day. Please tell us about any allergies or special diets." },
-  { q: "How much are the fees?", a: "Fees depend on your child's age and program. Please call or WhatsApp us, or visit the daycare, and we will gladly explain our fees and payment options." },
-  { q: "Can I visit before enrolling?", a: "Of course! We welcome parents to visit, see our rooms and meet our team. Just contact us to arrange a time." },
-  { q: "What happens if my child gets sick?", a: "For the safety of all children, sick children should stay at home. If your child becomes unwell at the daycare, we will call you immediately." },
-  { q: "Who can pick up my child?", a: "Only parents and adults you have authorised in writing. We will never release a child to someone not on the list." },
-];
