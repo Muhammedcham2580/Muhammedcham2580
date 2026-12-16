@@ -21,6 +21,11 @@ export default function Gallery() {
       if (e.key === "ArrowLeft") step(-1);
     };
     document.addEventListener("keydown", onKey);
+    // Load the neighbouring photos in advance so next/previous is instant
+    [1, -1].forEach((d) => {
+      const img = new window.Image();
+      img.src = GALLERY[(open + d + GALLERY.length) % GALLERY.length].src;
+    });
     document.body.style.overflow = "hidden";
     return () => {
       document.removeEventListener("keydown", onKey);
@@ -58,7 +63,7 @@ export default function Gallery() {
           >‹</button>
           <figure onClick={(e) => e.stopPropagation()}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={current.src} alt={current.label} />
+            <img key={current.src} src={current.src} alt={current.label} />
             <figcaption>{current.label} · {open! + 1} / {GALLERY.length}</figcaption>
           </figure>
           <button
