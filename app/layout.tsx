@@ -8,7 +8,7 @@ const nunito = Nunito({ subsets: ["latin"], weight: ["400", "600", "700", "800"]
 export const metadata: Metadata = {
   title: "FaBu Memorial Daycare & ELC | Daycare & Early Learning Centre in Bakoteh, The Gambia",
   description:
-    "FaBu Memorial Daycare & Early Learning Centre (ELC) in Bakoteh, The Gambia — a safe, caring and fun place for babies, toddlers and preschoolers to learn and grow, with English and Arabic lessons.",
+    "FaBu Memorial Daycare & Early Learning Centre (ELC) in Bakoteh, The Gambia — a safe, caring and fun place for babies, toddlers and preschoolers to learn and grow, with English, French and Arabic lessons.",
   openGraph: {
     title: "FaBu Memorial Daycare & ELC — Bakoteh",
     description: "A safe, loving place for your little ones to learn, play and grow.",

@@ -71,8 +71,8 @@ export const PROGRAMS = [
     title: "Preschool",
     age: "3 – 6 years",
     accent: "#3fb68b",
-    text: "Getting ready for nursery and primary school with early reading, numbers, writing, Arabic lessons and good manners.",
-    points: ["ABCs, phonics & counting", "Arabic letters, reading & writing", "Stories, rhymes & songs", "School-readiness skills"],
+    text: "Getting ready for nursery and primary school with early reading, numbers, writing, French and Arabic lessons, and good manners.",
+    points: ["ABCs, phonics & counting", "French words, songs & greetings", "Arabic letters, reading & writing", "Stories, rhymes & songs", "School-readiness skills"],
   },
 ];
 
@@ -80,7 +80,7 @@ export const FEATURES = [
   { icon: "shield", bg: "#ffe1dd", title: "Safe & Secure", text: "A secure compound, child-safe rooms and children only released to authorised adults." },
   { icon: "heart", bg: "#dce8ff", title: "Caring Staff", text: "Warm, patient caregivers who treat every child with love, respect and kindness." },
   { icon: "bowl", bg: "#d6f3e7", title: "Healthy Meals", text: "Nutritious meals and snacks prepared fresh and served on time, every day." },
-  { icon: "book", bg: "#fff1c7", title: "English & Arabic", text: "Early reading, writing and numbers in English, plus Arabic lessons — taught through songs, stories and play." },
+  { icon: "book", bg: "#fff1c7", title: "English, French & Arabic", text: "Early reading, writing and numbers in English, plus French and Arabic lessons — taught through songs, stories and play." },
   { icon: "sparkle", bg: "#efe3ff", title: "Clean Environment", text: "Rooms, toys and play areas cleaned daily to keep children healthy." },
   { icon: "smartphone", bg: "#ffe1dd", title: "Parent Updates", text: "We keep you informed about your child's day, meals, naps and progress." },
 ];
@@ -88,7 +88,7 @@ export const FEATURES = [
 export const ROUTINE = [
   { time: "7:30 AM", title: "Arrival & Welcome", text: "Warm greetings, health check and free play." },
   { time: "8:30 AM", title: "Breakfast", text: "A healthy start to the day." },
-  { time: "9:00 AM", title: "Circle Time & Lessons", text: "Prayers, songs, ABCs, Arabic, numbers and stories." },
+  { time: "9:00 AM", title: "Circle Time & Lessons", text: "Prayers, songs, ABCs, French, Arabic, numbers and stories." },
   { time: "10:30 AM", title: "Snack & Outdoor Play", text: "Running, games and fresh air." },
   { time: "12:00 PM", title: "Lunch", text: "A nutritious, home-style meal." },
   { time: "1:00 PM", title: "Nap / Quiet Time", text: "Rest and recharge." },
@@ -128,7 +128,7 @@ export const STATS = [
 export const NEEDS = [
   { icon: "container", title: "A 40ft container classroom", text: "Our biggest need: another 40ft container to create more classrooms as we grow." },
   { icon: "chair", title: "Tables & chairs", text: "Child-sized furniture so every child has a place to sit, write and learn." },
-  { icon: "books", title: "Books & writing materials", text: "Storybooks, exercise books, pencils, crayons and Arabic learning materials." },
+  { icon: "books", title: "Books & writing materials", text: "Storybooks, exercise books, pencils, crayons, and French and Arabic learning materials." },
   { icon: "blocks", title: "Toys & learning games", text: "Educational toys and play equipment that help little ones learn through play." },
   { icon: "bowl", title: "Food", text: "Help us keep serving healthy meals and snacks to the children every day." },
   { icon: "wrench", title: "Repairs & upkeep", text: "Support for repairs that keep our school safe, clean and welcoming." },
@@ -163,7 +163,7 @@ export const DAILY_ITEMS = [
 export const FAQS = [
   { q: "What ages do you accept?", a: "We care for children from about 6 months up to 6 years old, in groups suited to their age." },
   { q: "What are your opening hours?", a: "We are open Monday to Friday, from 7:30 AM to 6:00 PM. We are closed on weekends and public holidays." },
-  { q: "Do you teach Arabic?", a: "Yes. Alongside English, reading and numbers, our children learn Arabic — letters, reading and writing — in a fun, age-appropriate way." },
+  { q: "Which languages do you teach?", a: "English, French and Arabic. Alongside reading and numbers in English, our children learn French and Arabic — words, songs, letters and writing — in a fun, age-appropriate way." },
   { q: "Do you provide food?", a: "Yes. Children receive healthy meals and snacks during the day. Please tell us about any allergies or special diets." },
   { q: "How much are the fees?", a: "Fees depend on your child's age and program. Please call or WhatsApp us, or visit the daycare, and we will gladly explain our fees and payment options." },
   { q: "Can I visit before enrolling?", a: "Of course! We welcome parents to visit, see our rooms and meet our team. Just contact us to arrange a time." },

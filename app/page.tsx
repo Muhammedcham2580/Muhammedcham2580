@@ -64,7 +64,7 @@ export default function Home() {
                 <li><Icon name="baby" /> 6 months to 6 years</li>
                 <li><Icon name="bowl" /> Healthy meals</li>
                 <li><Icon name="shield" /> Safe &amp; secure</li>
-                <li><Icon name="book" /> English &amp; Arabic</li>
+                <li><Icon name="book" /> English, French &amp; Arabic</li>
               </ul>
             </div>
             <div className="hero-photo reveal">
