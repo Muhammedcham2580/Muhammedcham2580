@@ -447,7 +447,7 @@ p { margin: 0 0 1em; }
 .support .section-head p { color: #d4e1f1; }
 .needs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
 .need { background: #fff; color: var(--text); border-radius: var(--radius); padding: 1.6rem; box-shadow: var(--shadow); }
-.need-icon { font-size: 2rem; display: block; margin-bottom: .5rem; }
+.need-icon { margin-bottom: .9rem; }
 .need p { color: var(--muted); margin: 0; }
 .support-cta { text-align: center; max-width: 680px; margin: 3rem auto 0; }
 .support-cta .hero-cta { justify-content: center; }
@@ -461,3 +461,20 @@ p { margin: 0 0 1em; }
 @media (max-width: 600px) {
   .needs { grid-template-columns: 1fr; }
 }
+
+/* ---------- Line icons ---------- */
+.ico { width: 1.1em; height: 1.1em; display: inline-block; vertical-align: -0.18em; flex-shrink: 0; }
+.topbar .ico { color: var(--sun); }
+.hero-badges .ico { color: var(--coral); margin-right: .35em; }
+.hero-photo-tag .ico { color: var(--coral); }
+.program-icon { color: var(--accent); }
+.program-icon .ico { width: 30px; height: 30px; }
+.f-icon { color: var(--navy); }
+.f-icon .ico { width: 28px; height: 28px; }
+.need-icon { width: 54px; height: 54px; border-radius: 16px; background: #ffe9e6; color: var(--coral-dark); display: grid; place-items: center; }
+.need-icon .ico { width: 28px; height: 28px; }
+.c-icon { color: var(--coral); }
+.c-icon .ico { width: 22px; height: 22px; }
+.requirements h3 .ico { color: var(--coral); margin-right: .2em; }
+.enroll-points .ico { color: var(--sun); margin-right: .3em; }
+.btn .ico { margin-right: .35em; }

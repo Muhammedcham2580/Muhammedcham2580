@@ -1,6 +1,6 @@
 /* =========================================================
    FaBu Memorial Daycare & ELC — SITE SETTINGS & CONTENT
-   ✏️  Edit this file to update the details shown across the site.
+   Edit this file to update the details shown across the site.
    ========================================================= */
 
 export const SITE = {
@@ -51,7 +51,7 @@ export const NAV_LINKS = [
 
 export const PROGRAMS = [
   {
-    icon: "🍼",
+    icon: "bottle",
     title: "Infant Care",
     age: "6 months – 18 months",
     accent: "#ff6b5b",
@@ -59,7 +59,7 @@ export const PROGRAMS = [
     points: ["Personal feeding & sleep schedules", "Sensory play & music", "Daily updates for parents"],
   },
   {
-    icon: "🧸",
+    icon: "blocks",
     title: "Toddler Program",
     age: "18 months – 3 years",
     accent: "#5b8def",
@@ -67,7 +67,7 @@ export const PROGRAMS = [
     points: ["Language & social skills", "Potty training support", "Arts, crafts & outdoor play"],
   },
   {
-    icon: "🎒",
+    icon: "backpack",
     title: "Preschool",
     age: "3 – 6 years",
     accent: "#3fb68b",
@@ -77,12 +77,12 @@ export const PROGRAMS = [
 ];
 
 export const FEATURES = [
-  { icon: "🛡️", bg: "#ffe1dd", title: "Safe & Secure", text: "A secure compound, child-safe rooms and children only released to authorised adults." },
-  { icon: "💛", bg: "#dce8ff", title: "Caring Staff", text: "Warm, patient caregivers who treat every child with love, respect and kindness." },
-  { icon: "🍲", bg: "#d6f3e7", title: "Healthy Meals", text: "Nutritious meals and snacks prepared fresh and served on time, every day." },
-  { icon: "📖", bg: "#fff1c7", title: "English & Arabic", text: "Early reading, writing and numbers in English, plus Arabic lessons — taught through songs, stories and play." },
-  { icon: "🧼", bg: "#efe3ff", title: "Clean Environment", text: "Rooms, toys and play areas cleaned daily to keep children healthy." },
-  { icon: "📱", bg: "#ffe1dd", title: "Parent Updates", text: "We keep you informed about your child's day, meals, naps and progress." },
+  { icon: "shield", bg: "#ffe1dd", title: "Safe & Secure", text: "A secure compound, child-safe rooms and children only released to authorised adults." },
+  { icon: "heart", bg: "#dce8ff", title: "Caring Staff", text: "Warm, patient caregivers who treat every child with love, respect and kindness." },
+  { icon: "bowl", bg: "#d6f3e7", title: "Healthy Meals", text: "Nutritious meals and snacks prepared fresh and served on time, every day." },
+  { icon: "book", bg: "#fff1c7", title: "English & Arabic", text: "Early reading, writing and numbers in English, plus Arabic lessons — taught through songs, stories and play." },
+  { icon: "sparkle", bg: "#efe3ff", title: "Clean Environment", text: "Rooms, toys and play areas cleaned daily to keep children healthy." },
+  { icon: "smartphone", bg: "#ffe1dd", title: "Parent Updates", text: "We keep you informed about your child's day, meals, naps and progress." },
 ];
 
 export const ROUTINE = [
@@ -126,12 +126,12 @@ export const STATS = [
 
 /* SUPPORT: what the school needs most (shown to sponsors) */
 export const NEEDS = [
-  { icon: "🏗️", title: "A 40ft container classroom", text: "Our biggest need: another 40ft container to create more classrooms as we grow." },
-  { icon: "🪑", title: "Tables & chairs", text: "Child-sized furniture so every child has a place to sit, write and learn." },
-  { icon: "📚", title: "Books & writing materials", text: "Storybooks, exercise books, pencils, crayons and Arabic learning materials." },
-  { icon: "🧸", title: "Toys & learning games", text: "Educational toys and play equipment that help little ones learn through play." },
-  { icon: "🍲", title: "Food", text: "Help us keep serving healthy meals and snacks to the children every day." },
-  { icon: "🔧", title: "Repairs & upkeep", text: "Support for repairs that keep our school safe, clean and welcoming." },
+  { icon: "container", title: "A 40ft container classroom", text: "Our biggest need: another 40ft container to create more classrooms as we grow." },
+  { icon: "chair", title: "Tables & chairs", text: "Child-sized furniture so every child has a place to sit, write and learn." },
+  { icon: "books", title: "Books & writing materials", text: "Storybooks, exercise books, pencils, crayons and Arabic learning materials." },
+  { icon: "blocks", title: "Toys & learning games", text: "Educational toys and play equipment that help little ones learn through play." },
+  { icon: "bowl", title: "Food", text: "Help us keep serving healthy meals and snacks to the children every day." },
+  { icon: "wrench", title: "Repairs & upkeep", text: "Support for repairs that keep our school safe, clean and welcoming." },
 ];
 
 export const SPONSOR_WA_MESSAGE =

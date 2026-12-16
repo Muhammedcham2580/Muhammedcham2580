@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import Logo from "@/components/Logo";
 import Image from "next/image";
+import Icon from "@/components/Icon";
 import EnrollForm from "@/components/EnrollForm";
 import Gallery from "@/components/Gallery";
 import RevealOnScroll from "@/components/Reveal";
@@ -32,10 +33,10 @@ export default function Home() {
       {/* ============ TOP BAR ============ */}
       <div className="topbar">
         <div className="container topbar-inner">
-          <span>📍 Bakoteh, Kanifing Municipality, The Gambia</span>
+          <span><Icon name="pin" /> Bakoteh, Kanifing Municipality, The Gambia</span>
           <span className="topbar-right">
-            <span>🕗 {SITE.hoursShort}</span>
-            <a href={`tel:${mainPhone.dial}`}>📞 {mainPhone.display}</a>
+            <span><Icon name="clock" /> {SITE.hoursShort}</span>
+            <a href={`tel:${mainPhone.dial}`}><Icon name="phone" /> {mainPhone.display}</a>
           </span>
         </div>
       </div>
@@ -60,10 +61,10 @@ export default function Home() {
                 <a href="#contact" className="btn btn-ghost">Book a Visit</a>
               </div>
               <ul className="hero-badges">
-                <li><span>👶</span> 6 months to 6 years</li>
-                <li><span>🍲</span> Healthy meals</li>
-                <li><span>🛡️</span> Safe &amp; secure</li>
-                <li><span>📖</span> English &amp; Arabic</li>
+                <li><Icon name="baby" /> 6 months to 6 years</li>
+                <li><Icon name="bowl" /> Healthy meals</li>
+                <li><Icon name="shield" /> Safe &amp; secure</li>
+                <li><Icon name="book" /> English &amp; Arabic</li>
               </ul>
             </div>
             <div className="hero-photo reveal">
@@ -72,7 +73,7 @@ export default function Home() {
                 <Image src={HERO_PHOTO.src} alt={HERO_PHOTO.alt} fill priority sizes="(max-width: 900px) 92vw, 540px" />
               </div>
               <div className="hero-photo-tag">
-                <strong>📍 Real classrooms</strong>
+                <strong><Icon name="pin" /> Real classrooms</strong>
                 <span>Right here in {SITE.location}</span>
               </div>
             </div>
@@ -160,7 +161,7 @@ export default function Home() {
             <div className="cards-3">
               {PROGRAMS.map((p) => (
                 <article key={p.title} className="program-card reveal" style={{ "--accent": p.accent } as React.CSSProperties}>
-                  <div className="program-icon">{p.icon}</div>
+                  <div className="program-icon"><Icon name={p.icon} /></div>
                   <h3>{p.title}</h3>
                   <span className="age">{p.age}</span>
                   <p>{p.text}</p>
@@ -183,7 +184,7 @@ export default function Home() {
             <div className="features">
               {FEATURES.map((f) => (
                 <div key={f.title} className="feature reveal">
-                  <div className="f-icon" style={{ "--c": f.bg } as React.CSSProperties}>{f.icon}</div>
+                  <div className="f-icon" style={{ "--c": f.bg } as React.CSSProperties}><Icon name={f.icon} /></div>
                   <h3>{f.title}</h3>
                   <p>{f.text}</p>
                 </div>
@@ -272,13 +273,13 @@ export default function Home() {
             </div>
             <div className="requirements reveal">
               <div>
-                <h3>📋 What to bring when registering</h3>
+                <h3><Icon name="clipboard" /> What to bring when registering</h3>
                 <ul className="checklist">
                   {DOCUMENTS.map((d) => <li key={d}>{d}</li>)}
                 </ul>
               </div>
               <div>
-                <h3>🎒 What your child needs daily</h3>
+                <h3><Icon name="backpack" /> What your child needs daily</h3>
                 <ul className="checklist">
                   {DAILY_ITEMS.map((d) => <li key={d}>{d}</li>)}
                 </ul>
@@ -295,9 +296,9 @@ export default function Home() {
               <h2>Reserve a place for your child</h2>
               <p>Fill in the form and it will be sent straight to us on WhatsApp. We&apos;ll get back to you quickly to arrange a visit.</p>
               <ul className="enroll-points">
-                <li>✅ Limited spaces available</li>
-                <li>✅ Visits welcome Monday – Friday</li>
-                <li>✅ Friendly, quick response</li>
+                <li><Icon name="check" /> Limited spaces available</li>
+                <li><Icon name="check" /> Visits welcome Monday – Friday</li>
+                <li><Icon name="check" /> Friendly, quick response</li>
               </ul>
             </div>
             <EnrollForm />
@@ -337,7 +338,7 @@ export default function Home() {
             <div className="needs">
               {NEEDS.map((n) => (
                 <div key={n.title} className="need reveal">
-                  <span className="need-icon">{n.icon}</span>
+                  <span className="need-icon"><Icon name={n.icon} /></span>
                   <h3>{n.title}</h3>
                   <p>{n.text}</p>
                 </div>
@@ -346,8 +347,8 @@ export default function Home() {
             <div className="support-cta reveal">
               <p>Would you like to sponsor a classroom, donate supplies or partner with us? Please get in touch with {SITE.founder}.</p>
               <div className="hero-cta">
-                <a href={whatsappLink(SPONSOR_WA_MESSAGE)} className="btn btn-primary" target="_blank" rel="noopener noreferrer">💬 WhatsApp Mrs. Sanneh</a>
-                <a href={`mailto:${SITE.email}?subject=${encodeURIComponent("Supporting FaBu Memorial Daycare & ELC")}`} className="btn btn-light">✉️ Send an email</a>
+                <a href={whatsappLink(SPONSOR_WA_MESSAGE)} className="btn btn-primary" target="_blank" rel="noopener noreferrer"><Icon name="chat" /> WhatsApp Mrs. Sanneh</a>
+                <a href={`mailto:${SITE.email}?subject=${encodeURIComponent("Supporting FaBu Memorial Daycare & ELC")}`} className="btn btn-light"><Icon name="mail" /> Send an email</a>
               </div>
             </div>
           </div>
@@ -362,14 +363,14 @@ export default function Home() {
               <p>We&apos;d love to meet you and your little one. Call, WhatsApp or drop by during opening hours.</p>
               <ul className="contact-list">
                 <li>
-                  <span className="c-icon">📍</span>
+                  <span className="c-icon"><Icon name="pin" /></span>
                   <div>
                     <strong>Address</strong>
                     <p>{SITE.address.map((line) => <span key={line} className="line">{line}</span>)}</p>
                   </div>
                 </li>
                 <li>
-                  <span className="c-icon">📞</span>
+                  <span className="c-icon"><Icon name="phone" /></span>
                   <div>
                     <strong>Phone</strong>
                     <p>
@@ -380,24 +381,24 @@ export default function Home() {
                   </div>
                 </li>
                 <li>
-                  <span className="c-icon">💬</span>
+                  <span className="c-icon"><Icon name="chat" /></span>
                   <div>
                     <strong>WhatsApp</strong>
                     <p><a href={whatsappLink(DEFAULT_WA_MESSAGE)} target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a></p>
                   </div>
                 </li>
                 <li>
-                  <span className="c-icon">✉️</span>
+                  <span className="c-icon"><Icon name="mail" /></span>
                   <div><strong>Email</strong><p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p></div>
                 </li>
                 {SITE.facebook && (
                   <li>
-                    <span className="c-icon">👍</span>
+                    <span className="c-icon"><Icon name="facebook" /></span>
                     <div><strong>Facebook</strong><p><a href={SITE.facebook} target="_blank" rel="noopener noreferrer">Follow us on Facebook</a></p></div>
                   </li>
                 )}
                 <li>
-                  <span className="c-icon">🕗</span>
+                  <span className="c-icon"><Icon name="clock" /></span>
                   <div>
                     <strong>Opening Hours</strong>
                     <p>{SITE.hours.map((h) => <span key={h.days} className="line">{h.days}: {h.time}</span>)}</p>
