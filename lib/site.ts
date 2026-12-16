@@ -10,6 +10,10 @@ export const SITE = {
   address: ["FaBu Memorial Daycare & ELC", "Bakoteh, Kanifing Municipality", "The Gambia"],
 
   founder: "Mrs. Sanneh",
+  founded: "2020",
+
+  // Facebook page link, e.g. "https://www.facebook.com/yourpage". Leave "" to hide it.
+  facebook: "",
 
   // Phone numbers: `display` is how people read it, `dial` is for tapping to call (no spaces)
   phones: [
@@ -18,7 +22,7 @@ export const SITE = {
   ],
   // WhatsApp: digits only, country code first, NO "+" or spaces
   whatsapp: "220833997212",
-  email: "info@fabudaycare.com",
+  email: "awaceesaysanneh366@gmail.com",
 
   hoursShort: "Mon – Fri: 7:30 AM – 6:00 PM",
   hours: [
@@ -41,7 +45,7 @@ export const NAV_LINKS = [
   { href: "#routine", label: "Daily Routine" },
   { href: "#gallery", label: "Gallery" },
   { href: "#admissions", label: "Admissions" },
-  { href: "#faq", label: "FAQ" },
+  { href: "#support", label: "Support Us" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -65,7 +69,7 @@ export const PROGRAMS = [
   {
     icon: "🎒",
     title: "Preschool",
-    age: "3 – 5 years",
+    age: "3 – 6 years",
     accent: "#3fb68b",
     text: "Getting ready for nursery and primary school with early reading, numbers, writing, Arabic lessons and good manners.",
     points: ["ABCs, phonics & counting", "Arabic letters, reading & writing", "Stories, rhymes & songs", "School-readiness skills"],
@@ -107,12 +111,31 @@ export const GALLERY: { src: string; label: string; size?: "big" | "tall" | "wid
   { src: "/classroom/photo-10.jpg", label: "Learning letters and numbers", size: "tall" },
 ];
 
-/* TESTIMONIALS: ⚠️ replace with REAL quotes from parents (with their permission) before going live. */
-export const TESTIMONIALS = [
-  { quote: "Add a short quote from a happy parent here — what they love most about FaBu.", name: "Parent Name", role: "Parent of a toddler", color: "#ff6b5b" },
-  { quote: "Add a second parent quote here — for example about the staff, meals or safety.", name: "Parent Name", role: "Parent of a preschooler", color: "#5b8def" },
-  { quote: "Add a third parent quote here — for example how their child has grown since joining.", name: "Parent Name", role: "Parent of an infant", color: "#3fb68b" },
+/* TESTIMONIALS: REAL quotes from parents only (with their permission).
+   The "Parents Say" section stays hidden while this list is empty. Example:
+   { quote: "My son loves coming here every morning.", name: "Awa", role: "Parent of a toddler", color: "#ff6b5b" }, */
+export const TESTIMONIALS: { quote: string; name: string; role: string; color: string }[] = [];
+
+/* FACTS shown in the "Our Story" section */
+export const STATS = [
+  { value: "2020", label: "Founded during COVID" },
+  { value: "28", label: "Children enrolled" },
+  { value: "12", label: "Teachers & carers" },
+  { value: "6 mo – 6 yrs", label: "Ages we care for" },
 ];
+
+/* SUPPORT: what the school needs most (shown to sponsors) */
+export const NEEDS = [
+  { icon: "🏗️", title: "A 40ft container classroom", text: "Our biggest need: another 40ft container to create more classrooms as we grow." },
+  { icon: "🪑", title: "Tables & chairs", text: "Child-sized furniture so every child has a place to sit, write and learn." },
+  { icon: "📚", title: "Books & writing materials", text: "Storybooks, exercise books, pencils, crayons and Arabic learning materials." },
+  { icon: "🧸", title: "Toys & learning games", text: "Educational toys and play equipment that help little ones learn through play." },
+  { icon: "🍲", title: "Food", text: "Help us keep serving healthy meals and snacks to the children every day." },
+  { icon: "🔧", title: "Repairs & upkeep", text: "Support for repairs that keep our school safe, clean and welcoming." },
+];
+
+export const SPONSOR_WA_MESSAGE =
+  "Hello Mrs. Sanneh, I found the FaBu Memorial Daycare & ELC website and I would like to support the school.";
 
 export const STEPS = [
   { title: "Visit Us", text: "Come see our daycare in Bakoteh, meet the team and ask any questions." },
@@ -138,7 +161,7 @@ export const DAILY_ITEMS = [
 ];
 
 export const FAQS = [
-  { q: "What ages do you accept?", a: "We care for children from about 6 months up to 5 years old, in groups suited to their age." },
+  { q: "What ages do you accept?", a: "We care for children from about 6 months up to 6 years old, in groups suited to their age." },
   { q: "What are your opening hours?", a: "We are open Monday to Friday, from 7:30 AM to 6:00 PM. We are closed on weekends and public holidays." },
   { q: "Do you teach Arabic?", a: "Yes. Alongside English, reading and numbers, our children learn Arabic — letters, reading and writing — in a fun, age-appropriate way." },
   { q: "Do you provide food?", a: "Yes. Children receive healthy meals and snacks during the day. Please tell us about any allergies or special diets." },

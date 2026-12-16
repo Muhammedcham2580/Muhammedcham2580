@@ -441,3 +441,30 @@ p { margin: 0 0 1em; }
   .about-img { aspect-ratio: 4 / 5; }
   .gallery-item.big { grid-column: span 2; grid-row: span 2; }
 }
+
+/* ---------- Our Story stats ---------- */
+.stats { list-style: none; padding: 0; margin: 3.5rem 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+.stats li { background: var(--alt); border-radius: var(--radius); padding: 1.4rem 1rem; text-align: center; }
+.stats strong { display: block; font-family: var(--font-head); font-size: clamp(1.5rem, 3vw, 2.2rem); color: var(--coral-dark); line-height: 1.1; }
+.stats span { color: var(--muted); font-weight: 700; font-size: .95rem; }
+
+/* ---------- Support / sponsors ---------- */
+.support { background: linear-gradient(135deg, var(--navy) 0%, #2b5486 100%); color: #e6eef8; }
+.support h2 { color: #fff; }
+.support .section-head p { color: #d4e1f1; }
+.needs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.need { background: #fff; color: var(--text); border-radius: var(--radius); padding: 1.6rem; box-shadow: var(--shadow); }
+.need-icon { font-size: 2rem; display: block; margin-bottom: .5rem; }
+.need p { color: var(--muted); margin: 0; }
+.support-cta { text-align: center; max-width: 680px; margin: 3rem auto 0; }
+.support-cta .hero-cta { justify-content: center; }
+.btn-light { background: #fff; color: var(--navy); }
+.btn-light:hover { background: var(--sun); }
+
+@media (max-width: 900px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .needs { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .needs { grid-template-columns: 1fr; }
+}

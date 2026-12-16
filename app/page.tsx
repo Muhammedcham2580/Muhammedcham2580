@@ -13,6 +13,9 @@ import {
   HERO_PHOTO,
   ABOUT_PHOTO,
   TESTIMONIALS,
+  STATS,
+  NEEDS,
+  SPONSOR_WA_MESSAGE,
   STEPS,
   DOCUMENTS,
   DAILY_ITEMS,
@@ -57,7 +60,7 @@ export default function Home() {
                 <a href="#contact" className="btn btn-ghost">Book a Visit</a>
               </div>
               <ul className="hero-badges">
-                <li><span>👶</span> Babies to 5 years</li>
+                <li><span>👶</span> 6 months to 6 years</li>
                 <li><span>🍲</span> Healthy meals</li>
                 <li><span>🛡️</span> Safe &amp; secure</li>
                 <li><span>📖</span> English &amp; Arabic</li>
@@ -90,20 +93,24 @@ export default function Home() {
               </div>
               <div className="about-card">
                 <strong>Founded by {SITE.founder}</strong>
-                <p>Every child is safe, seen and loved.</p>
+                <p>In memory of Fatou &amp; Babou — Fa + Bu.</p>
               </div>
             </div>
             <div className="about-text reveal">
-              <span className="eyebrow">About Us</span>
-              <h2>More than a daycare — a second home</h2>
+              <span className="eyebrow">Our Story</span>
+              <h2>Started with love, named in memory</h2>
               <p>
-                {SITE.name} was founded by <strong>{SITE.founder}</strong> with one simple belief: every child deserves a happy, safe and loving start in
-                life. Located in the heart of {SITE.location}, we provide quality early childhood care for working
-                families in our community.
+                <strong>{SITE.founder}</strong> started FaBu to meet the educational needs of her growing grandchildren,
+                of working mothers, and of the wider community of {SITE.location} and the surrounding areas.
               </p>
               <p>
-                Our caring team nurtures each child&apos;s growth — their mind, body, manners and heart — through play,
-                songs, stories, early learning and plenty of love.
+                The school opened in the <strong>2020 – 2021 academic year</strong>, during the COVID-19 pandemic. It is
+                named in memory of her mother and father, <strong>Fatou</strong> and <strong>Babou</strong> — shortened
+                together as <strong>FaBu</strong>.
+              </p>
+              <p>
+                Today our team of 12 — seven full-time teachers, one part-time teacher, three carers and Mrs. Sanneh
+                herself — cares for 28 children every school day.
               </p>
               <div className="values">
                 <div className="value">
@@ -129,6 +136,16 @@ export default function Home() {
                 </div>
               </div>
             </div>
+          </div>
+          <div className="container">
+            <ul className="stats reveal">
+              {STATS.map((st) => (
+                <li key={st.label}>
+                  <strong>{st.value}</strong>
+                  <span>{st.label}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
@@ -210,7 +227,8 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ============ TESTIMONIALS ============ */}
+        {/* ============ TESTIMONIALS (hidden until real quotes are added) ============ */}
+        {TESTIMONIALS.length > 0 && (
         <section className="section alt" id="testimonials">
           <div className="container">
             <div className="section-head reveal">
@@ -233,6 +251,7 @@ export default function Home() {
             </div>
           </div>
         </section>
+        )}
 
         {/* ============ ADMISSIONS ============ */}
         <section className="section" id="admissions">
@@ -303,6 +322,37 @@ export default function Home() {
           </div>
         </section>
 
+        {/* ============ SUPPORT / SPONSORS ============ */}
+        <section className="section support" id="support">
+          <div className="container">
+            <div className="section-head reveal">
+              <span className="eyebrow light">Support FaBu</span>
+              <h2>Help us give more children a great start</h2>
+              <p>
+                FaBu is a small community school in {SITE.location}, The Gambia. We are registered and working towards
+                our full licence. Friends, organisations and sponsors — at home or abroad — can make a real difference
+                for our children.
+              </p>
+            </div>
+            <div className="needs">
+              {NEEDS.map((n) => (
+                <div key={n.title} className="need reveal">
+                  <span className="need-icon">{n.icon}</span>
+                  <h3>{n.title}</h3>
+                  <p>{n.text}</p>
+                </div>
+              ))}
+            </div>
+            <div className="support-cta reveal">
+              <p>Would you like to sponsor a classroom, donate supplies or partner with us? Please get in touch with {SITE.founder}.</p>
+              <div className="hero-cta">
+                <a href={whatsappLink(SPONSOR_WA_MESSAGE)} className="btn btn-primary" target="_blank" rel="noopener noreferrer">💬 WhatsApp Mrs. Sanneh</a>
+                <a href={`mailto:${SITE.email}?subject=${encodeURIComponent("Supporting FaBu Memorial Daycare & ELC")}`} className="btn btn-light">✉️ Send an email</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* ============ CONTACT ============ */}
         <section className="section alt" id="contact">
           <div className="container contact-grid">
@@ -340,6 +390,12 @@ export default function Home() {
                   <span className="c-icon">✉️</span>
                   <div><strong>Email</strong><p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p></div>
                 </li>
+                {SITE.facebook && (
+                  <li>
+                    <span className="c-icon">👍</span>
+                    <div><strong>Facebook</strong><p><a href={SITE.facebook} target="_blank" rel="noopener noreferrer">Follow us on Facebook</a></p></div>
+                  </li>
+                )}
                 <li>
                   <span className="c-icon">🕗</span>
                   <div>
@@ -367,7 +423,7 @@ export default function Home() {
         <div className="container footer-grid">
           <div>
             <Logo light />
-            <p className="footer-about">A safe, loving place for your little ones to learn, play and grow — proudly serving families in Bakoteh.</p>
+            <p className="footer-about">A safe, loving place for your little ones to learn, play and grow — proudly serving families in Bakoteh since 2020.</p>
           </div>
           <div>
             <h4>Quick Links</h4>
@@ -375,6 +431,7 @@ export default function Home() {
               <li><a href="#about">About Us</a></li>
               <li><a href="#programs">Programs</a></li>
               <li><a href="#admissions">Admissions</a></li>
+              <li><a href="#support">Support Us</a></li>
               <li><a href="#faq">FAQ</a></li>
             </ul>
           </div>
@@ -386,6 +443,7 @@ export default function Home() {
                 <li key={p.dial}><a href={`tel:${p.dial}`}>{p.display}</a></li>
               ))}
               <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
+              {SITE.facebook && <li><a href={SITE.facebook} target="_blank" rel="noopener noreferrer">Facebook</a></li>}
             </ul>
           </div>
           <div>
