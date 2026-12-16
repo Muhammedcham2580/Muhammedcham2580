@@ -118,7 +118,7 @@ export default function Home() {
                   <span className="dot coral" />
                   <div>
                     <strong>Our Mission</strong>
-                    <p>To give every child a safe, joyful and enriching environment where they can grow with confidence.</p>
+                    <p>{SITE.motto}</p>
                   </div>
                 </div>
                 <div className="value">
@@ -424,7 +424,7 @@ export default function Home() {
         <div className="container footer-grid">
           <div>
             <Logo light />
-            <p className="footer-about">A safe, loving place for your little ones to learn, play and grow — proudly serving families in Bakoteh since 2020.</p>
+            <p className="footer-about">{SITE.motto}</p>
           </div>
           <div>
             <h4>Quick Links</h4>

@@ -12,6 +12,9 @@ export const SITE = {
   founder: "Mrs. Sanneh",
   founded: "2020",
 
+  // The school motto (as written on the FaBu banner)
+  motto: "Developing young people in mind, body and character to prepare them for further education, being effective leaders and responsible citizens.",
+
   // Facebook page link, e.g. "https://www.facebook.com/yourpage". Leave "" to hide it.
   facebook: "",
 
