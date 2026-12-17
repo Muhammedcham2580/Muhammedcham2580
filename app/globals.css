@@ -484,3 +484,8 @@ p { margin: 0 0 1em; }
 .motto-quote p { font-family: var(--font-head); color: var(--navy); font-size: clamp(1.2rem, 2.4vw, 1.6rem); line-height: 1.45; margin: 0 0 .8rem; }
 .motto-quote footer { color: var(--muted); font-size: .95rem; font-weight: 700; }
 @media (max-width: 600px) { .motto-quote { padding: 1.5rem 1.3rem; } }
+
+/* ---------- Founder photo in the story card ---------- */
+.about-card { display: flex; align-items: center; gap: 1rem; max-width: 330px; }
+.founder-photo { width: 76px; height: 76px; border-radius: 50%; object-fit: cover; border: 3px solid var(--sun); flex-shrink: 0; }
+@media (max-width: 600px) { .founder-photo { width: 60px; height: 60px; } }

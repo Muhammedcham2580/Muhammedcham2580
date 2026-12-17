@@ -13,6 +13,7 @@ import {
   ROUTINE,
   HERO_PHOTO,
   ABOUT_PHOTO,
+  FOUNDER_PHOTO,
   TESTIMONIALS,
   STATS,
   NEEDS,
@@ -92,8 +93,11 @@ export default function Home() {
                 <Image src={ABOUT_PHOTO.src} alt={ABOUT_PHOTO.alt} fill sizes="(max-width: 900px) 92vw, 520px" />
               </div>
               <div className="about-card">
-                <strong>Founded by {SITE.founder}</strong>
-                <p>In memory of Fatou &amp; Babou — Fa + Bu.</p>
+                <Image src={FOUNDER_PHOTO.src} alt={FOUNDER_PHOTO.alt} width={76} height={76} className="founder-photo" />
+                <div>
+                  <strong>Founded by {SITE.founder}</strong>
+                  <p>In memory of Fatou &amp; Babou — Fa + Bu.</p>
+                </div>
               </div>
             </div>
             <div className="about-text reveal">

@@ -102,6 +102,7 @@ export const ROUTINE = [
 /* PHOTOS used in the welcome and about sections */
 export const HERO_PHOTO = { src: "/classroom/photo-02.jpg", alt: "Children writing at their tables in a FaBu classroom" };
 export const ABOUT_PHOTO = { src: "/classroom/photo-07.jpg", alt: "A FaBu teacher working with a group of children" };
+export const FOUNDER_PHOTO = { src: "/images/founder.jpg", alt: "Mrs. Sanneh, founder of FaBu Memorial Daycare & ELC" };
 
 /* GALLERY: photos live in /public/classroom.
    size: "big" = 2×2 tile, "tall" = 1×2 tile, "wide" = 2×1 tile, leave out for a normal tile. */
